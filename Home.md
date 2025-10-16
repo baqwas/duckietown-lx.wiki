@@ -37,5 +37,5 @@ The foundational step for autonomous navigation is **Camera Calibration**. The p
 
 I invite you to follow along as this project grows into a comprehensive technical resource.
 
-* [Dependencies Installation]() 
+* [Dependencies Installation](https://github.com/baqwas/duckietown-lx/wiki/Dependencies-Installation) 
 * [Duckiematrix](https://github.com/baqwas/duckietown-lx/wiki/Duckiematrix) 
