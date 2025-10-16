@@ -11,4 +11,4 @@
 
 ## Custom Map 
 
-<[home]()> <[prev]()>
+<[home](https://github.com/baqwas/duckietown-lx/wiki)> <[prev](https://github.com/baqwas/duckietown-lx/wiki)>
