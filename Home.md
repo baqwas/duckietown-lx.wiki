@@ -7,7 +7,7 @@ A dedicated GitHub Wiki for the ETH Zurich Course to serve as a comprehensive pe
 | Course | ETH Zurich Duckietown Course (_Autonomous Driving_) | 
 | Goal | To create a comprehensive, well-documented resource covering core robotics principles used in the LX environment, supporting a deep learning and practice exercise. | 
 
-# # Project Overview and Objectives 
+## Project Overview and Objectives 
 The primary objective of this wiki is to maintain a detailed, accessible record of my journey through the Duckietown coursework. Each section (page) documents a specific module, linking theory with practical code and results. 
 ### Key Objectives 
 1. **Theory to Practice:** Clearly explain the mathematical and algorithmic basis for each module (e.g., pinhole camera model, homography, kinematic models). 
