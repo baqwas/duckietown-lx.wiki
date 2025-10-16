@@ -36,3 +36,6 @@ The foundational step for autonomous navigation is **Camera Calibration**. The p
 * The resulting **Intrinsic Matrix ($\mathbf{K}$)** and **Distortion Coefficients ($\mathbf{D}$)**. 
 
 I invite you to follow along as this project grows into a comprehensive technical resource.
+
+* [Dependencies Installation]() 
+* [Duckiematrix]() 
