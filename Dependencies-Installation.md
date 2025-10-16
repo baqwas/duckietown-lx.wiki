@@ -118,8 +118,6 @@ Checkpoint ✅
 
 ```
 dts config docker credentials info 
-
-```
 2025-10-16 ... dts[3609] INFO Docker credentials:
 	registry:   docker.io
 	username:   baqwas
