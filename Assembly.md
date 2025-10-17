@@ -1,10 +1,10 @@
-| Assembly | Step | Notes | 
-|----------|------|-------|
-| Camera | | | 
-| | 1 | ✅ | 
-| | 2 | | 
-| Bottom | | |
-| | 3 | | 
+| Assembly | Step | Notes | Status | 
+|----------|------|-------|--------| 
+| Camera | | | | 
+| | 1 | Camera, cable | ✅ | 
+| | 2 | N2 x4, N2x8 x4, camera holder | | 
+| Bottom | | | | 
+| | 3 | base plate, terminal, N2 | | 
 | | 4 | | 
 | | 5 | | 
 | | 6 | | 
